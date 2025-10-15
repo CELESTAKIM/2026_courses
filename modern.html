@@ -1,0 +1,2372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GIS & Remote Sensing Bootcamp | Celesta Kim (@CELESTAKIM_GIS)</title>
+    <meta name="description" content="From pixels to production — learn Python, Google Earth Engine, WebGIS & Cartography. Mentorship by Celesta Kim (BSc GIS & RS, DeKUT). Starts 2026.">
+    <meta name="author" content="Celesta Kim">
+    <meta name="robots" content="index, follow">
+
+    <link rel="canonical" href="https://www.yourdomain.com/bootcamp-2026">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.yourdomain.com/bootcamp-2026">
+    <meta property="og:title" content="GIS & Remote Sensing Bootcamp | Celesta Kim">
+    <meta property="og:description" content="Hands-on GIS Development Bootcamp with Python, GEE, and WebGIS. Starts 2026.">
+    <meta property="og:image" content="https://www.yourdomain.com/poster.jpg"> <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://www.yourdomain.com/bootcamp-2026">
+    <meta property="twitter:title" content="GIS & Remote Sensing Bootcamp | Celesta Kim">
+    <meta property="twitter:description" content="Hands-on GIS Development Bootcamp with Python, GEE, and WebGIS. Starts 2026.">
+    <meta property="twitter:image" content="https://www.yourdomain.com/poster.jpg">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Course",
+      "name": "GIS & Remote Sensing Development Bootcamp",
+      "description": "Comprehensive bootcamp focused on practical geospatial development including Python, Google Earth Engine, and WebGIS.",
+      "provider": {
+        "@type": "Organization",
+        "name": "CELESTAKIM_GIS"
+      },
+      "educationalCredentialAwarded": "Certificate of Completion",
+      "coursePrerequisites": "Basic understanding of GIS concepts is helpful but not mandatory.",
+      "courseMode": "Online",
+      "startDate": "2026-01-01",
+      "image": "https://www.yourdomain.com/poster.jpg",
+      "mentors": [{
+        "@type": "Person",
+        "name": "Celesta Kim",
+        "jobTitle": "GIS & Remote Sensing Developer",
+        "alumniOf": "Dedan Kimathi University of Technology (DeKUT)",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "Customer Service",
+          "email": "celestakim018@gmail.com",
+          "telephone": "+254702781490"
+        }
+      }]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Celesta Kim",
+      "url": "https://www.linkedin.com/in/kimathi-joram-21020232b/",
+      "jobTitle": "GIS & Remote Sensing Developer & Mentor",
+      "email": "celestakim018@gmail.com",
+      "telephone": "+254702781490",
+      "sameAs": [
+        "https://www.linkedin.com/in/kimathi-joram-21020232b/",
+        "https://www.youtube.com/@CELESTAKIM_GIS"
+      ]
+    }
+    </script>
+
+    <style>
+        /* CSS Reset and Base Styles */
+        :root {
+            --color-navy: #071232;
+            --color-emerald: #00d084;
+            --color-skyblue: #4db6ac;
+            --color-white: #ffffff;
+            --color-text-light: #f4f4f4;
+            --color-dark-accent: #050e28;
+            --font-main: 'Arial', sans-serif;
+            --font-headings: 'Helvetica Neue', Arial, sans-serif;
+        }
+
+        /* Accessibility: Skip to Content Link */
+        .skip-link {
+            position: absolute;
+            top: -40px;
+            left: 0;
+            background: var(--color-emerald);
+            color: var(--color-navy);
+            padding: 8px;
+            z-index: 10000;
+            transition: top 0.3s;
+            text-decoration: none;
+        }
+
+        .skip-link:focus {
+            top: 0;
+        }
+
+        /* General Body and Container Styles */
+        body {
+            font-family: var(--font-main);
+            background-color: var(--color-navy);
+            color: var(--color-text-light);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            scroll-behavior: smooth;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-headings);
+            color: var(--color-white);
+            font-weight: 700;
+            letter-spacing: 1px;
+            margin-top: 0;
+        }
+
+        h2 {
+            font-size: 2.5rem; /* Large heading size for sections */
+            border-bottom: 2px solid var(--color-emerald);
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+            text-transform: uppercase;
+        }
+
+        a {
+            color: var(--color-emerald);
+            text-decoration: none;
+            transition: color 0.3s, background-color 0.3s;
+        }
+
+        a:hover, a:focus {
+            color: var(--color-skyblue);
+            text-decoration: underline;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        section {
+            padding: 80px 20px;
+            min-height: 50vh; /* Ensures content sections have visual weight */
+            border-bottom: 1px solid var(--color-dark-accent);
+        }
+
+        /* Utility Classes */
+        .text-center { text-align: center; }
+        .text-emerald { color: var(--color-emerald); }
+        .bg-dark-accent { background-color: var(--color-dark-accent); }
+        .shadow-soft { box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2); }
+
+        /* Buttons and Call-to-Action (CTA) Styles */
+        .btn {
+            display: inline-block;
+            padding: 12px 28px;
+            font-size: 1rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: transform 0.2s, background-color 0.2s, box-shadow 0.2s;
+            border: none;
+            text-align: center;
+        }
+
+        .btn-primary {
+            background-color: var(--color-emerald);
+            color: var(--color-navy);
+            box-shadow: 0 0 10px rgba(0, 208, 132, 0.7); /* Neon glow */
+        }
+
+        .btn-primary:hover, .btn-primary:focus {
+            background-color: var(--color-skyblue);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(77, 182, 172, 0.5);
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--color-emerald);
+            border: 2px solid var(--color-emerald);
+        }
+
+        .btn-secondary:hover, .btn-secondary:focus {
+            background-color: rgba(0, 208, 132, 0.1);
+            color: var(--color-skyblue);
+            border-color: var(--color-skyblue);
+        }
+
+        /*
+        ================================================================================
+        HEADER, NAVIGATION & HERO SECTION STYLES
+        ================================================================================
+        */
+
+        /* Sticky Header */
+        header {
+            background-color: var(--color-navy);
+            padding: 15px 20px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 3px solid var(--color-dark-accent);
+        }
+
+        .nav-wrapper {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .logo a {
+            font-size: 1.8rem;
+            font-weight: 900;
+            color: var(--color-emerald);
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        /* Desktop Navigation */
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+        }
+
+        nav ul li {
+            margin-left: 25px;
+        }
+
+        nav ul a {
+            color: var(--color-white);
+            font-weight: 500;
+            padding: 5px 0;
+            display: block;
+            position: relative;
+        }
+
+        /* Hover animation for nav links */
+        nav ul a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background-color: var(--color-emerald);
+            transition: width 0.3s ease-out;
+        }
+
+        nav ul a:hover::after, nav ul a.active::after {
+            width: 100%;
+        }
+
+        /* Mobile Menu (Hamburger) */
+        .menu-toggle {
+            display: none; /* Hidden on desktop */
+            background: none;
+            border: none;
+            color: var(--color-emerald);
+            font-size: 2rem;
+            cursor: pointer;
+            z-index: 1001;
+        }
+
+        /* Hero Section */
+        #home {
+            position: relative;
+            height: 90vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            overflow: hidden;
+            background: var(--color-navy);
+            /* Subtle radial gradient for depth */
+            background: radial-gradient(circle at 50% 10%, #0a1b42 0%, var(--color-navy) 70%);
+        }
+
+        .hero-content {
+            z-index: 10;
+            max-width: 800px;
+            padding: 20px;
+        }
+
+        .hero-title {
+            font-size: 3.5rem;
+            margin-bottom: 10px;
+            line-height: 1.1;
+            text-shadow: 0 0 15px rgba(0, 208, 132, 0.4);
+        }
+
+        .hero-subtitle {
+            font-size: 1.5rem;
+            margin-bottom: 30px;
+            color: var(--color-skyblue);
+            font-weight: 300;
+        }
+
+        /* Countdown Timer Styling */
+        .countdown-timer {
+            margin-top: 20px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 15px;
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 8px;
+            border: 1px solid rgba(0, 208, 132, 0.5);
+            max-width: 400px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .countdown-item span {
+            display: block;
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--color-emerald);
+        }
+
+        .countdown-item small {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            color: var(--color-skyblue);
+        }
+
+        /* Placeholder for Animated Globe/Map Overlay (SVG/CSS) */
+        .hero-globe-placeholder {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            opacity: 0.1;
+            z-index: 5;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 1000'%3E%3Cdefs%3E%3CradialGradient id='g' cx='500' cy='500' r='500' gradientUnits='userSpaceOnUse'%3E%3Cstop offset='0' stop-color='%23071232' stop-opacity='0'/%3E%3Cstop offset='1' stop-color='%23071232' stop-opacity='0.5'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='500' cy='500' r='450' fill='none' stroke='%2300d084' stroke-width='2' opacity='0.5'/%3E%3Cpath fill='none' stroke='%234db6ac' stroke-width='1' d='M 500 50 C 700 150 700 850 500 950 C 300 850 300 150 500 50 Z'/%3E%3Cpath fill='none' stroke='%234db6ac' stroke-width='1' d='M 50 500 C 150 300 850 300 950 500 C 850 700 150 700 50 500 Z'/%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+            animation: subtle-pulse 20s infinite alternate linear;
+        }
+
+        @keyframes subtle-pulse {
+            0% { transform: scale(1); opacity: 0.1; }
+            100% { transform: scale(1.05); opacity: 0.15; }
+        }
+
+        /* YouTube Launch Banner */
+        .youtube-banner {
+            background-color: var(--color-dark-accent);
+            padding: 10px 0;
+            text-align: center;
+            border-top: 2px solid var(--color-emerald);
+            border-bottom: 2px solid var(--color-emerald);
+        }
+
+        .youtube-banner h3 {
+            margin: 0;
+            font-size: 1.2rem;
+            color: var(--color-skyblue);
+        }
+
+        .youtube-banner .btn {
+            margin-left: 20px;
+            font-size: 0.9rem;
+            padding: 8px 15px;
+        }
+
+        /*
+        ================================================================================
+        SECTION SPECIFIC STYLES (GRID, ACCORDIONS, FORMS)
+        ================================================================================
+        */
+
+        /* Grid for Content Sections (Desktop) */
+        .content-grid {
+            display: grid;
+            gap: 40px;
+            grid-template-columns: 1fr;
+        }
+
+        @media (min-width: 900px) {
+            .content-grid {
+                grid-template-columns: 1fr 2fr; /* Typical 1/3, 2/3 layout for bio/content */
+            }
+            .curriculum-grid {
+                grid-template-columns: repeat(3, 1fr); /* 3 columns for modules */
+            }
+            .two-col-desktop {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        /* About Section */
+        .bio-card {
+            background-color: var(--color-dark-accent);
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            border-left: 5px solid var(--color-emerald);
+        }
+
+        .bio-card img {
+            border-radius: 50%;
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border: 4px solid var(--color-skyblue);
+            margin-bottom: 15px;
+        }
+
+        .skills-list {
+            list-style: none;
+            padding: 0;
+            margin-top: 20px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .skills-list li {
+            background-color: rgba(0, 208, 132, 0.1);
+            color: var(--color-emerald);
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+
+        /* Why Bootcamp Benefits */
+        .benefit-item {
+            padding: 20px;
+            border: 1px solid var(--color-dark-accent);
+            border-radius: 8px;
+            transition: background-color 0.3s, transform 0.3s;
+        }
+
+        .benefit-item:hover {
+            background-color: var(--color-dark-accent);
+            transform: translateY(-5px);
+        }
+
+        .benefit-item h3 {
+            color: var(--color-skyblue);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        /* Accordion (Curriculum & FAQ) */
+        .accordion-item {
+            margin-bottom: 15px;
+            background-color: var(--color-dark-accent);
+            border-radius: 8px;
+            overflow: hidden;
+            border: 1px solid rgba(0, 208, 132, 0.2);
+        }
+
+        .accordion-button {
+            width: 100%;
+            background-color: var(--color-dark-accent);
+            color: var(--color-white);
+            padding: 18px;
+            text-align: left;
+            border: none;
+            outline: none;
+            cursor: pointer;
+            font-size: 1.1rem;
+            font-weight: 600;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: background-color 0.2s;
+        }
+
+        .accordion-button:hover, .accordion-button:focus {
+            background-color: rgba(0, 208, 132, 0.15);
+        }
+
+        .accordion-content {
+            padding: 0 18px;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease-out;
+            background-color: var(--color-navy);
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .accordion-content p {
+            padding: 15px 0;
+        }
+
+        .accordion-icon {
+            font-size: 1.5rem;
+            transition: transform 0.3s;
+        }
+
+        .accordion-button[aria-expanded="true"] .accordion-icon {
+            transform: rotate(45deg); /* Plus to X */
+        }
+
+        /* Curriculum Specific Layout */
+        .curriculum-module {
+            padding: 20px;
+            border: 1px solid var(--color-skyblue);
+            border-radius: 8px;
+            margin-bottom: 20px;
+            background-color: var(--color-dark-accent);
+        }
+
+        .curriculum-module h4 {
+            color: var(--color-emerald);
+            margin-bottom: 10px;
+        }
+
+        .curriculum-module ul {
+            padding-left: 20px;
+            list-style: '• ';
+        }
+
+        /* Schedule/Timeline */
+        .timeline {
+            position: relative;
+            padding: 20px 0;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            width: 3px;
+            background-color: var(--color-emerald);
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            margin-left: -1.5px;
+        }
+
+        .timeline-event {
+            padding: 10px 40px;
+            position: relative;
+            background-color: inherit;
+            width: 50%;
+        }
+
+        .timeline-event.left {
+            left: 0;
+            text-align: right;
+        }
+
+        .timeline-event.right {
+            left: 50%;
+            text-align: left;
+        }
+
+        .timeline-event::after {
+            content: '';
+            position: absolute;
+            width: 25px;
+            height: 25px;
+            right: -17px;
+            background-color: var(--color-navy);
+            border: 4px solid var(--color-skyblue);
+            top: 15px;
+            border-radius: 50%;
+            z-index: 1;
+        }
+
+        .timeline-event.right::after {
+            left: -17px;
+        }
+
+        .timeline-content {
+            padding: 20px 30px;
+            background-color: var(--color-dark-accent);
+            position: relative;
+            border-radius: 6px;
+            border: 1px solid rgba(77, 182, 172, 0.3);
+        }
+
+        /* Projects Section */
+        .project-card {
+            background-color: var(--color-dark-accent);
+            padding: 25px;
+            border-radius: 8px;
+            border-top: 5px solid var(--color-emerald);
+            margin-bottom: 20px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .project-card h4 {
+            color: var(--color-skyblue);
+        }
+
+        .tech-stack-list {
+            list-style: none;
+            padding: 0;
+            margin-top: 10px;
+        }
+
+        .tech-stack-list li {
+            display: inline-block;
+            background-color: var(--color-navy);
+            padding: 3px 10px;
+            border-radius: 5px;
+            margin-right: 5px;
+            font-size: 0.85rem;
+            color: var(--color-emerald);
+        }
+
+        /* Pricing/Enrollment */
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .pricing-tier {
+            background-color: var(--color-dark-accent);
+            padding: 30px;
+            border-radius: 12px;
+            text-align: center;
+            border: 2px solid var(--color-navy);
+            transition: all 0.3s;
+        }
+
+        .pricing-tier:hover {
+            border-color: var(--color-emerald);
+            transform: scale(1.03);
+            box-shadow: 0 0 20px rgba(0, 208, 132, 0.5);
+        }
+
+        .tier-header {
+            padding-bottom: 15px;
+            margin-bottom: 20px;
+            border-bottom: 1px dashed rgba(255, 255, 255, 0.2);
+        }
+
+        .tier-header h3 {
+            color: var(--color-skyblue);
+            font-size: 1.8rem;
+            margin-bottom: 5px;
+        }
+
+        .price-display {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--color-emerald);
+            margin: 10px 0 20px;
+        }
+
+        .price-display small {
+            font-size: 1rem;
+            color: var(--color-text-light);
+            font-weight: 300;
+        }
+
+        .tier-features {
+            list-style: none;
+            padding: 0;
+            margin-bottom: 30px;
+            text-align: left;
+        }
+
+        .tier-features li {
+            padding: 8px 0;
+            border-bottom: 1px dotted rgba(255, 255, 255, 0.1);
+            display: flex;
+            align-items: center;
+        }
+
+        .tier-features li::before {
+            content: '✔';
+            color: var(--color-emerald);
+            margin-right: 10px;
+            font-weight: 700;
+        }
+
+        .tier-features li.excluded::before {
+            content: '✖';
+            color: #d9534f;
+        }
+
+        .tier-features li.excluded {
+            opacity: 0.6;
+            text-decoration: line-through;
+        }
+
+        /* Blog Preview */
+        .blog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .blog-post-card {
+            background-color: var(--color-dark-accent);
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 5px solid var(--color-skyblue);
+            transition: transform 0.3s;
+        }
+
+        .blog-post-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .blog-post-card h4 {
+            color: var(--color-emerald);
+            margin-bottom: 10px;
+        }
+
+        /* Contact Form Styles */
+        #contact-form {
+            background-color: var(--color-dark-accent);
+            padding: 40px;
+            border-radius: 10px;
+            border: 1px solid rgba(0, 208, 132, 0.3);
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 600;
+            color: var(--color-skyblue);
+        }
+
+        .form-group input[type="text"],
+        .form-group input[type="email"],
+        .form-group input[type="tel"],
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #333;
+            border-radius: 5px;
+            background-color: var(--color-navy);
+            color: var(--color-white);
+            font-size: 1rem;
+            box-sizing: border-box; /* Crucial for padding/border calculation */
+        }
+
+        .form-group input:focus, .form-group textarea:focus, .form-group select:focus {
+            border-color: var(--color-emerald);
+            outline: none;
+            box-shadow: 0 0 5px rgba(0, 208, 132, 0.5);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .checkbox-group {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 20px;
+            font-size: 0.9rem;
+        }
+
+        .checkbox-group input[type="checkbox"] {
+            margin-top: 4px;
+            margin-right: 10px;
+            transform: scale(1.2);
+        }
+
+        .contact-info-card {
+            background-color: var(--color-navy);
+            padding: 30px;
+            border-radius: 10px;
+            border-right: 5px solid var(--color-emerald);
+            align-self: flex-start;
+        }
+
+        .contact-info-card h3 {
+            color: var(--color-emerald);
+            margin-bottom: 20px;
+            text-transform: uppercase;
+        }
+
+        .contact-info-card p {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .contact-info-card a {
+            word-break: break-all;
+        }
+
+        .social-links {
+            margin-top: 20px;
+        }
+
+        .social-links a {
+            font-size: 1.5rem;
+            margin-right: 15px;
+            color: var(--color-skyblue);
+        }
+
+        .social-links a:hover {
+            color: var(--color-emerald);
+        }
+
+        /* Form Feedback Messages */
+        .form-message {
+            padding: 15px;
+            margin-top: 15px;
+            border-radius: 5px;
+            font-weight: 600;
+            display: none;
+        }
+
+        .form-success {
+            background-color: rgba(0, 208, 132, 0.2);
+            border: 1px solid var(--color-emerald);
+            color: var(--color-emerald);
+        }
+
+        .form-error {
+            background-color: rgba(217, 83, 79, 0.2);
+            border: 1px solid #d9534f;
+            color: #d9534f;
+        }
+
+        /*
+        ================================================================================
+        MODAL & OVERLAY STYLES (for Cart and Video)
+        ================================================================================
+        */
+        .modal-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.8);
+            display: none; /* Hidden by default */
+            justify-content: center;
+            align-items: center;
+            z-index: 2000;
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+
+        .modal-overlay.active {
+            display: flex;
+            opacity: 1;
+        }
+
+        .modal-content {
+            background-color: var(--color-navy);
+            padding: 30px;
+            border-radius: 10px;
+            width: 90%;
+            max-width: 600px;
+            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.5);
+            position: relative;
+            border: 3px solid var(--color-emerald);
+        }
+
+        .close-modal {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: none;
+            border: none;
+            color: var(--color-white);
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        .cart-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+            border-bottom: 1px dashed rgba(255, 255, 255, 0.1);
+        }
+
+        .cart-total {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--color-emerald);
+            margin-top: 20px;
+            padding-top: 10px;
+            border-top: 2px solid var(--color-skyblue);
+        }
+
+        /*
+        ================================================================================
+        FOOTER & MISC STYLES
+        ================================================================================
+        */
+
+        footer {
+            background-color: var(--color-dark-accent);
+            padding: 40px 20px;
+            text-align: center;
+            border-top: 5px solid var(--color-navy);
+        }
+
+        .footer-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .footer-nav ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .footer-nav a {
+            color: var(--color-skyblue);
+            font-size: 0.9rem;
+        }
+
+        .footer-social-links a {
+            font-size: 1.8rem;
+            margin: 0 10px;
+            color: var(--color-emerald);
+            transition: color 0.3s;
+        }
+
+        .footer-social-links a:hover {
+            color: var(--color-skyblue);
+        }
+
+        .copyright-text {
+            margin-top: 15px;
+            font-size: 0.8rem;
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        /* Cookie Banner */
+        .cookie-banner {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background-color: rgba(0, 0, 0, 0.9);
+            color: var(--color-text-light);
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 5000;
+            font-size: 0.9rem;
+            box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.5);
+            display: none; /* Hidden by default, shown by JS */
+        }
+
+        .cookie-banner button {
+            background-color: var(--color-emerald);
+            color: var(--color-navy);
+            border: none;
+            padding: 8px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: 600;
+        }
+
+        /*
+        ================================================================================
+        MEDIA QUERIES (MOBILE-FIRST)
+        ================================================================================
+        */
+
+        /* Mobile Layout */
+        @media (max-width: 900px) {
+            h2 {
+                font-size: 2rem;
+            }
+            .hero-title {
+                font-size: 2.5rem;
+            }
+            .hero-subtitle {
+                font-size: 1.2rem;
+            }
+
+            /* Mobile Navigation Overrides */
+            nav {
+                display: none;
+                position: absolute;
+                top: 70px; /* Below header */
+                left: 0;
+                width: 100%;
+                background-color: var(--color-navy);
+                border-top: 1px solid var(--color-emerald);
+                box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+            }
+
+            nav.active {
+                display: block;
+            }
+
+            nav ul {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            nav ul li {
+                margin: 0;
+                border-bottom: 1px solid var(--color-dark-accent);
+            }
+
+            nav ul a {
+                padding: 15px 20px;
+            }
+
+            .menu-toggle {
+                display: block; /* Show hamburger */
+            }
+
+            /* Timeline Mobile Fix */
+            .timeline::before {
+                left: 31px;
+            }
+            .timeline-event {
+                width: 100%;
+                padding-left: 70px;
+                padding-right: 25px;
+            }
+            .timeline-event.right, .timeline-event.left {
+                left: 0;
+            }
+            .timeline-event.left::after, .timeline-event.right::after {
+                left: 15px;
+            }
+            .timeline-event.left {
+                text-align: left;
+            }
+        }
+
+        /* Print Stylesheet */
+        @media print {
+            body {
+                background-color: white;
+                color: black;
+                font-size: 12pt;
+            }
+            header, footer, .menu-toggle, .btn, .youtube-banner, .modal-overlay, .cookie-banner {
+                display: none !important;
+            }
+            a {
+                color: #000 !important;
+                text-decoration: underline;
+            }
+            section {
+                padding: 10px;
+                border: 1px solid #ccc;
+                margin-bottom: 20px;
+                page-break-inside: avoid;
+            }
+            h2 {
+                border-bottom: 2px solid #000;
+                color: #000;
+            }
+            .accordion-content {
+                max-height: none !important; /* Force all content open */
+                display: block;
+            }
+            .pricing-tier, .project-card, .blog-post-card {
+                border: 1px solid #ccc;
+                margin-bottom: 10px;
+                box-shadow: none;
+            }
+        }
+
+    </style>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLMDJ87tcQW0l6O/S8U+Q3i5h1/g4e004E3JvjK5q5N9sP2hGq7M/7B5lC5T6S0rA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    </head>
+
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <script>
+        // JS VARIABLES FOR EASY EDITING:
+        const USER_EMAIL = "celestakim018@gmail.com";
+        const USER_PHONE = "+254702781490";
+        const LINKEDIN_URL = "https://www.linkedin.com/in/kimathi-joram-21020232b/";
+        const YOUTUBE_URL = "https://www.youtube.com/@CELESTAKIM_GIS";
+        const SPONSOR_PAYMENT_FORM = "https://docs.google.com/forms/d/e/1FAIpQLSedt8f2-H3wh_VFDSXqH37MReLqV3d4gXUS82OCbJVvA7QwuQ/viewform?usp=header";
+        const PROGRAM_START_DATE = new Date("2026-01-01T09:00:00"); // Start of 2026
+
+        // Placeholder for future Google Analytics or other snippets
+        // </script>
+
+    <div class="youtube-banner" role="complementary">
+        <div class="container">
+            <h3>YouTube Launch 2026! Exclusive content drops will start.</h3>
+            <a href="${YOUTUBE_URL}" target="_blank" class="btn btn-secondary" aria-label="Subscribe to Celesta Kim's YouTube Channel">
+                <i class="fab fa-youtube"></i> Subscribe Now (Placeholder)
+            </a>
+        </div>
+    </div>
+
+    <header id="header">
+        <div class="nav-wrapper">
+            <div class="logo">
+                <a href="#home" aria-label="CELESTAKIM_GIS Home">CELESTAKIM<span class="text-emerald">_GIS</span></a>
+            </div>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <i class="fas fa-bars"></i>
+            </button>
+            <nav id="mainNav" role="navigation">
+                <ul>
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#curriculum" class="nav-link">Curriculum</a></li>
+                    <li><a href="#schedule" class="nav-link">Schedule</a></li>
+                    <li><a href="#projects" class="nav-link">Projects & Portfolio</a></li>
+                    <li><a href="#resources" class="nav-link">Resources</a></li>
+                    <li><a href="#pricing" class="nav-link">Pricing & Enrollment</a></li>
+                    <li><a href="#faqs" class="nav-link">FAQs</a></li>
+                    <li><a href="#blog" class="nav-link">Blog Preview</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+
+        <section id="home" class="hero-section">
+            <div class="hero-globe-placeholder" aria-hidden="true"></div>
+            <div class="hero-content">
+                <h1 class="hero-title">GIS & Remote Sensing Development Bootcamp</h1>
+                <p class="hero-subtitle">
+                    From pixels to production — learn Python, Google Earth Engine, WebGIS & Cartography. Mentorship by **Celesta Kim** (BSc GIS & RS, DeKUT). **Starts 2026.**
+                </p>
+
+                <div class="countdown-timer" id="countdown">
+                    <div class="countdown-item"><span id="days">00</span><small>Days</small></div>
+                    <div class="countdown-item"><span id="hours">00</span><small>Hours</small></div>
+                    <div class="countdown-item"><span id="minutes">00</span><small>Minutes</small></div>
+                    <div class="countdown-item"><span id="seconds">00</span><small>Seconds</small></div>
+                </div>
+
+                <a href="#pricing" class="btn btn-primary cta-pulse" id="heroCta">
+                    Reserve your seat — Notify me <i class="fas fa-arrow-right"></i>
+                </a>
+
+                <p style="margin-top: 15px;">
+                    <button class="btn btn-secondary" id="openVideoModal" disabled aria-label="Promo Video (Available 2026)">
+                        <i class="fas fa-video"></i> Promo Video (Launches 2026)
+                    </button>
+                </p>
+            </div>
+        </section>
+
+        <section id="about" class="bg-dark-accent">
+            <div class="container">
+                <h2 class="text-center">About Celesta Kim & The Bootcamp</h2>
+                <div class="content-grid">
+                    <aside class="bio-card shadow-soft" role="complementary">
+                        <img src="https://via.placeholder.com/150/00d084/071232?text=Celesta+Kim" alt="Professional portrait of Celesta Kim" loading="lazy">
+                        <h3 class="text-white">Celesta Kim</h3>
+                        <p class="text-emerald">@CELESTAKIM_GIS</p>
+                        <p><strong>BSc GIS & Remote Sensing (DeKUT)</strong></p>
+                        <p class="text-center">
+                            I teach practical geospatial development—Python scripts, Earth Engine analysis, and interactive web maps. My philosophy is **learning by doing**. I focus on industry-relevant tools and creating a portfolio you can use immediately.
+                        </p>
+                        <hr style="border-color: rgba(255, 255, 255, 0.1);">
+                        <h4 class="text-skyblue">Key Skills</h4>
+                        <ul class="skills-list">
+                            <li>Python (Pandas, GeoPandas)</li>
+                            <li>Google Earth Engine (GEE)</li>
+                            <li>JavaScript (GEE, Leaflet)</li>
+                            <li>PostGIS / SQL</li>
+                            <li>QGIS & Cartography</li>
+                            <li>WebGIS Development (Dashboards, APIs)</li>
+                        </ul>
+                    </aside>
+
+                    <article>
+                        <h3 class="text-emerald">Why Choose This GIS Development Bootcamp?</h3>
+                        <p>
+                            The geospatial industry demands developers who can connect theory with code. This bootcamp is specifically designed to bridge that gap, moving you from a GIS user to a GIS developer capable of building production-ready applications.
+                        </p>
+
+                        <div class="two-col-desktop" style="margin-top: 30px; display: grid; gap: 20px;">
+                            <div class="benefit-item">
+                                <h3><i class="fas fa-laptop-code"></i> Hands-on, Code-First Projects</h3>
+                                <p>Forget endless lectures. Every week is centered on a major project that requires writing real, scalable code using industry-standard tools like Python and GEE.</p>
+                            </div>
+                            <div class="benefit-item">
+                                <h3><i class="fas fa-user-graduate"></i> Direct Mentorship & Feedback</h3>
+                                <p>Get personalized guidance from Celesta Kim. Small cohort sizes ensure you receive direct code reviews and strategic advice tailored to your career goals.</p>
+                            </div>
+                            <div class="benefit-item">
+                                <h3><i class="fas fa-briefcase"></i> Portfolio-Ready Deliverables</h3>
+                                <p>You won't just learn; you'll build. Finish the course with 5+ complete, demonstrable projects for your GitHub and LinkedIn, making you a competitive candidate.</p>
+                            </div>
+                            <div class="benefit-item">
+                                <h3><i class="fas fa-cogs"></i> Focus on Industry Tools</h3>
+                                <p>We move beyond basic desktop GIS to master cloud computing (GEE), professional databases (PostGIS), and interactive web mapping libraries (Leaflet/Mapbox GL JS).</p>
+                            </div>
+                        </div>
+
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="curriculum">
+            <div class="container">
+                <h2 class="text-center">Bootcamp Curriculum: From Pixels to Production</h2>
+                <p class="text-center text-skyblue" style="font-size: 1.1rem; margin-bottom: 40px;">
+                    This bootcamp is hands-on. Each module has a practical deliverable you can include in your portfolio. Total estimated commitment: $12+$ Weeks / $180+$ Hours.
+                </p>
+
+                <div class="text-center" style="margin-bottom: 20px;">
+                    <button class="btn btn-secondary" id="expandAllCurriculum">Expand All</button>
+                    <button class="btn btn-secondary" id="collapseAllCurriculum">Collapse All</button>
+                    <a href="#" class="btn btn-secondary" id="downloadSyllabusBtn"><i class="fas fa-file-pdf"></i> Download Syllabus (PDF Placeholder)</a>
+                </div>
+
+                <div id="curriculum-accordion">
+                    <div class="accordion-item" aria-labelledby="heading-w1">
+                        <button class="accordion-button" id="heading-w1" aria-expanded="false" aria-controls="content-w1">
+                            <span>Week 1-2: Python & GeoPandas Fundamentals</span>
+                            <span class="accordion-icon fas fa-plus" aria-hidden="true"></span>
+                        </button>
+                        <div class="accordion-content" id="content-w1" role="region" aria-labelledby="heading-w1">
+                            <div class="curriculum-module">
+                                <h4>Skills Covered (40 Hrs Est.)</h4>
+                                <ul>
+                                    <li>Python basics: Data Structures, Control Flow, Functions.</li>
+                                    <li>Working with tabular data: Pandas.</li>
+                                    <li>Vector data in Python: GeoPandas, Shapely.</li>
+                                    <li>Basic spatial operations: Buffering, intersections, attribute joins.</li>
+                                </ul>
+                                <h4>Tools</h4>
+                                <p>Python, Jupyter Notebooks, GeoPandas, Fiona, Rtree</p>
+                                <h4>Deliverable</h4>
+                                <p><strong>Project 1:</strong> A complete Python script to clean, process, and perform a spatial join on two shapefiles, outputting a new GeoJSON.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item" aria-labelledby="heading-w2">
+                        <button class="accordion-button" id="heading-w2" aria-expanded="false" aria-controls="content-w2">
+                            <span>Week 3-4: Google Earth Engine (GEE) - Data & Analysis</span>
+                            <span class="accordion-icon fas fa-plus" aria-hidden="true"></span>
+                        </button>
+                        <div class="accordion-content" id="content-w2" role="region" aria-labelledby="heading-w2">
+                            <div class="curriculum-module">
+                                <h4>Skills Covered (35 Hrs Est.)</h4>
+                                <ul>
+                                    <li>GEE JavaScript API fundamentals: Image, ImageCollection, FeatureCollection.</li>
+                                    <li>Cloud-based data filtering (Sentinel, Landsat) and visualization.</li>
+                                    <li>Time series analysis: Calculating NDVI and creating time lapse videos.</li>
+                                    <li>Map Algebra and advanced spectral indices.</li>
+                                </ul>
+                                <h4>Tools</h4>
+                                <p>Google Earth Engine Code Editor (JavaScript), Python API (EE), Jupyter Lab</p>
+                                <h4>Deliverable</h4>
+                                <p><strong>Project 2:</strong> Interactive GEE script demonstrating NDVI time-series analysis over a custom area of interest.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item" aria-labelledby="heading-w3">
+                        <button class="accordion-button" id="heading-w3" aria-expanded="false" aria-controls="content-w3">
+                            <span>Week 5-6: Interactive Web Mapping with Leaflet & JavaScript</span>
+                            <span class="accordion-icon fas fa-plus" aria-hidden="true"></span>
+                        </button>
+                        <div class="accordion-content" id="content-w3" role="region" aria-labelledby="heading-w3">
+                            <div class="curriculum-module">
+                                <h4>Skills Covered (30 Hrs Est.)</h4>
+                                <ul>
+                                    <li>HTML, CSS, and vanilla JavaScript for front-end GIS.</li>
+                                    <li>Leaflet.js: Adding layers, markers, popups, and custom controls.</li>
+                                    <li>Handling GeoJSON and TopoJSON data client-side.</li>
+                                    <li>Introduction to map projections and tiling services.</li>
+                                </ul>
+                                <h4>Tools</h4>
+                                <p>HTML5, CSS3, JavaScript, Leaflet.js, VS Code</p>
+                                <h4>Deliverable</h4>
+                                <p><strong>Project 3:</strong> A fully responsive, interactive web map hosted on GitHub Pages, visualizing local data with custom markers and styling.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item" aria-labelledby="heading-w4">
+                        <button class="accordion-button" id="heading-w4" aria-expanded="false" aria-controls="content-w4">
+                            <span>Week 7-8: PostGIS, SQL & Data Science for Geospatial</span>
+                            <span class="accordion-icon fas fa-plus" aria-hidden="true"></span>
+                        </button>
+                        <div class="accordion-content" id="content-w4" role="region" aria-labelledby="heading-w4">
+                            <div class="curriculum-module">
+                                <h4>Skills Covered (35 Hrs Est.)</h4>
+                                <ul>
+                                    <li>PostgreSQL/PostGIS setup and data ingestion.</li>
+                                    <li>Advanced spatial SQL queries (ST_Intersects, ST_Distance, etc.).</li>
+                                    <li>Connecting Python (Psycopg2/SQLAlchemy) to PostGIS.</li>
+                                    <li>Introduction to data visualization with libraries like Matplotlib/Seaborn.</li>
+                                </ul>
+                                <h4>Tools</h4>
+                                <p>PostgreSQL, PostGIS, PGAdmin, Python, Psycopg2</p>
+                                <h4>Deliverable</h4>
+                                <p><strong>Project 4:</strong> A system that ingests raw data into a PostGIS database and runs three complex spatial queries to generate reports.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item" aria-labelledby="heading-w5">
+                        <button class="accordion-button" id="heading-w5" aria-expanded="false" aria-controls="content-w5">
+                            <span>Week 9-10: Dashboards, ML & Final Integration</span>
+                            <span class="accordion-icon fas fa-plus" aria-hidden="true"></span>
+                        </button>
+                        <div class="accordion-content" id="content-w5" role="region" aria-labelledby="heading-w5">
+                            <div class="curriculum-module">
+                                <h4>Skills Covered (40 Hrs Est.)</h4>
+                                <ul>
+                                    <li>Building interactive data dashboards using Streamlit or Dash.</li>
+                                    <li>Displaying GEE/PostGIS output dynamically on a web dashboard.</li>
+                                    <li>Introduction to Machine Learning for Geospatial (e.g., Land Use/Land Cover classification using Earth Engine or Scikit-learn).</li>
+                                    <li>Containerization basics (Docker concept).</li>
+                                </ul>
+                                <h4>Tools</h4>
+                                <p>Streamlit/Dash (Python), GEE, Scikit-learn, Docker (Conceptual)</p>
+                                <h4>Deliverable</h4>
+                                <p><strong>Project 5:</strong> A fully functioning web dashboard that showcases a land cover classification result and interactive statistics.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item" aria-labelledby="heading-w6">
+                        <button class="accordion-button" id="heading-w6" aria-expanded="false" aria-controls="content-w6">
+                            <span>Week 11-12+: Portfolio Review & Career Development</span>
+                            <span class="accordion-icon fas fa-plus" aria-hidden="true"></span>
+                        </button>
+                        <div class="accordion-content" id="content-w6" role="region" aria-labelledby="heading-w6">
+                            <div class="curriculum-module">
+                                <h4>Focus (20+ Hrs Est.)</h4>
+                                <ul>
+                                    <li>One-on-one portfolio review and optimization.</li>
+                                    <li>Structuring a geospatial developer resume and LinkedIn profile.</li>
+                                    <li>Job search strategies and interview preparation for GIS developer roles.</li>
+                                    <li>Advanced topic: Introduction to Cloud Platforms (AWS/Azure/GCP) for GIS data hosting.</li>
+                                </ul>
+                                <h4>Tools</h4>
+                                <p>GitHub, LinkedIn, Career Resources</p>
+                                <h4>Deliverable</h4>
+                                <p><strong>Final Deliverable:</strong> A complete, polished online portfolio linking all 5 major projects and a professional developer CV.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-center" style="margin-top: 40px;">
+                    <p class="text-emerald">All enrolled students receive a signed **Certificate of Completion** upon successful submission of the final portfolio project.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="schedule" class="bg-dark-accent">
+            <div class="container">
+                <h2 class="text-center">Bootcamp Schedule & Timeline</h2>
+                <p class="text-center text-skyblue" style="font-size: 1.2rem; font-weight: 700;">
+                    <i class="fas fa-clock"></i> PROGRAM STARTS JANUARY 2026!
+                </p>
+
+                <div class="timeline">
+                    <div class="timeline-event left">
+                        <div class="timeline-content">
+                            <h3>Program Kick-off & Orientation (Week 1)</h3>
+                            <p><strong>Date:</strong> 1st Week of January 2026</p>
+                            <p><strong>Focus:</strong> Environment setup, community introduction, Python prerequisites check. (Online Live Session)</p>
+                            <p class="text-emerald"><strong>Mandatory:</strong> Initial 2-Hour Live Session.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-event right">
+                        <div class="timeline-content">
+                            <h3>Weekly Live Coding & Q&A (Weeks 1-12)</h3>
+                            <p><strong>Day/Time:</strong> Every Tuesday, 7:00 PM - 9:00 PM EAT</p>
+                            <p><strong>Focus:</strong> Deep dive into the current week's module, live problem-solving, and Q&A with Celesta Kim.</p>
+                            <p class="text-emerald"><strong>Platform:</strong> Exclusive Zoom/Google Meet</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-event left">
+                        <div class="timeline-content">
+                            <h3>Mid-Bootcamp Project Review (Week 6)</h3>
+                            <p><strong>Focus:</strong> Review of WebGIS (Leaflet) and GEE projects. Dedicated 1-on-1 mentorship slots open for Intensive Tier students.</p>
+                            <p class="text-emerald"><strong>Milestone:</strong> Complete Modules 1-3.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-event right">
+                        <div class="timeline-content">
+                            <h3>YouTube Livestream / Office Hours</h3>
+                            <p><strong>Day/Time:</strong> Every Friday, 4:00 PM - 5:00 PM EAT</p>
+                            <p><strong>Focus:</strong> Open-access session for general GIS/coding questions, advanced topics, and industry news. (Public/Optional)</p>
+                            <p class="text-emerald"><strong>Platform:</strong> YouTube (@CELESTAKIM_GIS)</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-event left">
+                        <div class="timeline-content">
+                            <h3>Final Portfolio Submission & Review (Week 12+)</h3>
+                            <p><strong>Focus:</strong> Final project submission, certification process, and career guidance workshop.</p>
+                            <p class="text-emerald"><strong>Outcome:</strong> Certificate of Completion and a ready-to-use portfolio.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects">
+            <div class="container">
+                <h2 class="text-center">Projects & Portfolio: What You'll Build</h2>
+                <p class="text-center">These are the high-impact, portfolio-ready projects that will define your skills as a geospatial developer.</p>
+
+                <div class="two-col-desktop" style="display: grid; gap: 30px; margin-top: 40px;">
+
+                    <div class="project-card">
+                        <h4>1. NDVI Time-Series Analyzer</h4>
+                        <p><strong>Description:</strong> A GEE application that visualizes vegetation health change (NDVI) over a 5-year period for any user-defined region, complete with charting capabilities.</p>
+                        <ul class="tech-stack-list">
+                            <li>Google Earth Engine (JS/Python)</li>
+                            <li>Sentinel/Landsat Data</li>
+                            <li>Chart API</li>
+                        </ul>
+                        <p class="text-emerald"><strong>Expected Learning:</strong> Advanced image collection filtering, reducer functions, cloud computing efficiency.</p>
+                    </div>
+
+                    <div class="project-card">
+                        <h4>2. LULC Classification Web Dashboard</h4>
+                        <p><strong>Description:</strong> A Streamlit/Dash application that takes a satellite image, performs a supervised Land Use/Land Cover classification using ML models, and displays the results and accuracy metrics on a dashboard.</p>
+                        <ul class="tech-stack-list">
+                            <li>Streamlit/Dash (Python)</li>
+                            <li>Scikit-learn/GEE Classifier</li>
+                            <li>Folium/Leaflet</li>
+                        </ul>
+                        <p class="text-emerald"><strong>Expected Learning:</strong> Geospatial Machine Learning integration, Python dashboarding, data pipeline construction.</p>
+                    </div>
+
+                    <div class="project-card">
+                        <h4>3. Urban Change Detection Web Map</h4>
+                        <p><strong>Description:</strong> A Leaflet/JavaScript map that highlights significant urban sprawl or deforestation by comparing two time periods using PostGIS data output and advanced cartography techniques.</p>
+                        <ul class="tech-stack-list">
+                            <li>Leaflet.js</li>
+                            <li>PostGIS/SQL</li>
+                            <li>Vector Styling (CSS)</li>
+                        </ul>
+                        <p class="text-emerald"><strong>Expected Learning:</strong> Front-end map library mastery, spatial database querying, dynamic web data visualization.</p>
+                    </div>
+
+                    <div class="project-card">
+                        <h4>4. Geospatial Data API with Python</h4>
+                        <p><strong>Description:</strong> Building a simple Python-based API (e.g., FastAPI/Flask) that serves geospatial data from a PostGIS database as GeoJSON, ready for consumption by any web application.</p>
+                        <ul class="tech-stack-list">
+                            <li>Python (FastAPI/Flask)</li>
+                            <li>PostGIS/SQLAlchemy</li>
+                            <li>REST API principles</li>
+                        </ul>
+                        <p class="text-emerald"><strong>Expected Learning:</strong> Full-stack GIS development concepts, building professional data services.</p>
+                    </div>
+
+                    <div class="project-card">
+                        <h4>5. Disaster Response Readiness Map</h4>
+                        <p><strong>Description:</strong> A custom Python application that processes real-time weather data and visualizes potential flood or drought risk zones using GeoPandas for spatial analysis, exporting a map PDF.</p>
+                        <ul class="tech-stack-list">
+                            <li>Python (GeoPandas, Matplotlib)</li>
+                            <li>Real-time Data Fetching</li>
+                            <li>Data Visualization</li>
+                        </ul>
+                        <p class="text-emerald"><strong>Expected Learning:</strong> Data integration from multiple sources, non-web spatial analysis, automated reporting.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="resources" class="bg-dark-accent">
+            <div class="container">
+                <h2 class="text-center">Essential GIS Development Resources</h2>
+                <p class="text-center">A curated list of tools, datasets, and templates you'll use throughout the bootcamp and beyond.</p>
+
+                <div class="two-col-desktop" style="display: grid; gap: 30px; margin-top: 40px;">
+                    <div>
+                        <h3 class="text-emerald"><i class="fas fa-download"></i> Downloadables & Templates</h3>
+                        <ul>
+                            <li><a href="#" class="text-skyblue" id="syllabusDownloadLink"><i class="fas fa-file-alt"></i> **Bootcamp Full Syllabus (Detailed)**</a> - *Triggers client-side print/PDF*</li>
+                            <li><a href="https://github.com/placeholder-celestakim/templates" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> GitHub Project Templates</a> - *Starter code for all major projects.*</li>
+                            <li><a href="#" target="_blank"><i class="fas fa-clipboard-list"></i> Python for GIS Cheat Sheet (PDF Placeholder)</a> - *Quick reference for GeoPandas/Shapely.*</li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h3 class="text-skyblue"><i class="fas fa-tools"></i> Core Tools & Datasets</h3>
+                        <ul>
+                            <li><a href="https://code.earthengine.google.com/" target="_blank" rel="noopener noreferrer"><i class="fas fa-cloud"></i> **Google Earth Engine (GEE)**</a> - *Cloud platform for geospatial analysis.*</li>
+                            <li><a href="https://qgis.org/en/site/" target="_blank" rel="noopener noreferrer"><i class="fas fa-map-marked-alt"></i> QGIS Desktop</a> - *The essential open-source desktop GIS.*</li>
+                            <li><a href="https://www.postgresql.org/docs/current/postgis.html" target="_blank" rel="noopener noreferrer"><i class="fas fa-database"></i> PostGIS Documentation</a> - *The world's leading spatial database extension.*</li>
+                            <li><a href="https://sentinel.esa.int/web/sentinel/home" target="_blank" rel="noopener noreferrer"><i class="fas fa-satellite-dish"></i> Sentinel & Landsat Data</a> - *Primary data sources for remote sensing tasks.*</li>
+                            <li><a href="https://www.kaggle.com/datasets/paultimothymooney/eurosat-satellite-image-classification" target="_blank" rel="noopener noreferrer"><i class="fas fa-globe-africa"></i> EuroSAT Sample Dataset</a> - *Pre-classified ML training data.*</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="pricing">
+            <div class="container text-center">
+                <h2>Enrollment Tiers & Pricing</h2>
+                <p class="text-skyblue">Choose the path that fits your learning style. Secure your spot now for the 2026 intake.</p>
+
+                <div class="pricing-grid">
+                    <div class="pricing-tier shadow-soft" data-tier="audit" data-price="0">
+                        <div class="tier-header">
+                            <h3>Free Audit Pass</h3>
+                            <p>Test the waters with limited access.</p>
+                        </div>
+                        <p class="price-display text-emerald">Free<small>/Limited</small></p>
+                        <ul class="tier-features">
+                            <li><i class="fas fa-check-circle"></i> Access to all recorded lectures.</li>
+                            <li><i class="fas fa-check-circle"></i> Downloadable code templates.</li>
+                            <li class="excluded"><i class="fas fa-times-circle"></i> Weekly Live Q&A Sessions.</li>
+                            <li class="excluded"><i class="fas fa-times-circle"></i> Direct Code Review by Celesta.</li>
+                            <li class="excluded"><i class="fas fa-times-circle"></i> Certificate of Completion.</li>
+                        </ul>
+                        <button class="btn btn-secondary add-to-cart" data-tier="audit" data-price="0" data-name="Free Audit Pass">Select Tier</button>
+                    </div>
+
+                    <div class="pricing-tier shadow-soft" data-tier="standard" data-price="250">
+                        <div class="tier-header">
+                            <h3 class="text-white">Standard Developer</h3>
+                            <p>Full, comprehensive bootcamp access.</p>
+                        </div>
+                        <p class="price-display">UGX 900,000 <small>| Approx $250 USD</small></p>
+                        <ul class="tier-features">
+                            <li><i class="fas fa-check-circle"></i> **Everything in Audit Pass.**</li>
+                            <li><i class="fas fa-check-circle"></i> Weekly Live Q&A Sessions.</li>
+                            <li><i class="fas fa-check-circle"></i> Peer-to-peer review and community support.</li>
+                            <li><i class="fas fa-check-circle"></i> Full Certificate of Completion.</li>
+                            <li class="excluded"><i class="fas fa-times-circle"></i> 1-on-1 Mentorship Sessions.</li>
+                        </ul>
+                        <button class="btn btn-primary add-to-cart" data-tier="standard" data-price="250" data-name="Standard Developer Tier">Enroll — Limited Seats</button>
+                    </div>
+
+                    <div class="pricing-tier shadow-soft" data-tier="intensive" data-price="500">
+                        <div class="tier-header">
+                            <h3 class="text-white">Mentorship Intensive</h3>
+                            <p>Personalized, high-impact career guidance.</p>
+                        </div>
+                        <p class="price-display text-emerald">UGX 1,800,000 <small>| Approx $500 USD</small></p>
+                        <ul class="tier-features">
+                            <li><i class="fas fa-check-circle"></i> **Everything in Standard Tier.**</li>
+                            <li><i class="fas fa-check-circle"></i> **Four (4) 1-on-1 Code Review Sessions.**</li>
+                            <li><i class="fas fa-check-circle"></i> Personalized career roadmap development.</li>
+                            <li><i class="fas fa-check-circle"></i> Priority portfolio review and endorsement.</li>
+                        </ul>
+                        <button class="btn btn-primary add-to-cart" data-tier="intensive" data-price="500" data-name="Mentorship Intensive Tier">Enroll — Limited Seats</button>
+                    </div>
+                </div>
+
+                <div class="text-center" style="margin-top: 40px;">
+                    <p class="text-emerald" style="font-weight: 600;">Secure Enrollment Process:</p>
+                    <p>1. Select your tier above. 2. Click "Enroll" to view payment instructions. 3. Complete the GEOSSG payment confirmation form below after payment.</p>
+                    <p><a href="#contact" class="text-skyblue">Questions about payment? Contact us directly.</a></p>
+                </div>
+            </div>
+        </section>
+
+        <div id="checkoutModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+            <div class="modal-content">
+                <button class="close-modal" aria-label="Close checkout modal">&times;</button>
+                <h3 id="checkoutTitle" class="text-emerald">Your Enrollment Cart</h3>
+
+                <div id="cartItemsDisplay">
+                    <div class="cart-item">
+                        <span>Tier Selected: <strong id="selectedTierName">Standard Developer Tier</strong></span>
+                        <span>Price: <strong id="selectedTierPrice">$250 USD</strong></span>
+                    </div>
+                </div>
+
+                <div class="cart-total">
+                    Total Due: <span id="cartTotal">$250 USD</span>
+                </div>
+
+                <h4 style="margin-top: 25px;">Payment & Confirmation Steps:</h4>
+                <ol style="text-align: left;">
+                    <li><strong>Make Payment:</strong> Transfer the fee (UGX or equivalent USD) via Mobile Money or Bank Transfer (Instructions provided after reserving seat).</li>
+                    <li><strong>Confirmation:</strong> Click the button below to fill out the **mandatory** payment confirmation form from our sponsor **GEOSSG (Global Earth Observation and Spatial Solutions Group)**.</li>
+                    <li><strong>Approval:</strong> Upon verification, the administrator (Celesta Kim) will use the email provided in this form to grant you access credentials for the course platform.</li>
+                </ol>
+
+                <a href="${SPONSOR_PAYMENT_FORM}" target="_blank" class="btn btn-primary" style="width: 100%; margin-top: 20px;">
+                    <i class="fas fa-external-link-alt"></i> Go to GEOSSG Payment Confirmation Form
+                </a>
+                <p style="font-size: 0.85rem; margin-top: 10px;">*You must complete this confirmation form to finalize your enrollment.*</p>
+            </div>
+        </div>
+
+        <div id="videoModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="videoTitle">
+            <div class="modal-content">
+                <button class="close-modal" aria-label="Close video modal">&times;</button>
+                <h3 id="videoTitle" class="text-emerald">Bootcamp Launch Trailer (Available 2026)</h3>
+
+                <div id="videoPlaceholder" style="position: relative; width: 100%; padding-bottom: 56.25%; height: 0; overflow: hidden; background-color: var(--color-dark-accent);">
+                    <p class="text-center" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); color: var(--color-skyblue); font-weight: 600;">
+                        [YouTube Promo Video Iframe Placeholder - Launches 2026]
+                    </p>
+                </div>
+
+                <div id="videoWaitlist" style="margin-top: 20px;">
+                    <p class="text-center">The official trailer launches in 2026! Be the first to know:</p>
+                    <form id="waitlistForm" class="text-center">
+                        <input type="email" placeholder="Your Email for Launch Notification" required style="padding: 10px; width: 60%; margin-right: 10px; border: 1px solid var(--color-emerald);">
+                        <button type="submit" class="btn btn-secondary">Notify Me</button>
+                    </form>
+                    <p id="waitlistMessage" style="color: var(--color-emerald); margin-top: 10px; display: none; text-align: center;">Thank you! We'll email you when the video and program launch.</p>
+                </div>
+            </div>
+        </div>
+
+        <section id="testimonials" class="bg-dark-accent">
+            <div class="container text-center">
+                <h2>Endorsements & Community</h2>
+
+                <div class="pricing-grid">
+                    <blockquote class="shadow-soft" style="background-color: var(--color-navy); padding: 30px; border-left: 5px solid var(--color-skyblue); border-radius: 8px;">
+                        <i class="fas fa-quote-left text-emerald" style="font-size: 1.5rem; margin-bottom: 15px; display: block;"></i>
+                        <p style="font-style: italic;">"Celesta's teaching simplified GEE for me. I went from reading documentation to building a full-scale flood analysis model in just two weeks. The hands-on approach is unparalleled."</p>
+                        <cite style="display: block; margin-top: 15px; font-weight: 600;">— Jane Doe, GIS Analyst (Placeholder)</cite>
+                    </blockquote>
+                    <blockquote class="shadow-soft" style="background-color: var(--color-navy); padding: 30px; border-left: 5px solid var(--color-skyblue); border-radius: 8px;">
+                        <i class="fas fa-quote-left text-emerald" style="font-size: 1.5rem; margin-bottom: 15px; display: block;"></i>
+                        <p style="font-style: italic;">"The mentorship tier was a game-changer. I got tailored advice for my final project, which helped me land my first GIS development internship. Highly recommend the focus on portfolio building."</p>
+                        <cite style="display: block; margin-top: 15px; font-weight: 600;">— John Smith, Geospatial Developer (Placeholder)</cite>
+                    </blockquote>
+                </div>
+
+                <div style="margin-top: 50px; padding: 30px; border: 2px dashed var(--color-emerald); border-radius: 10px;">
+                    <h3 class="text-emerald"><i class="fas fa-users"></i> Organized & Supported by Community</h3>
+                    <p>While this is a personal mentorship program, it proudly draws its foundational community support from the <strong class="text-skyblue">DeKUT GDEV Club</strong> (Dedan Kimathi University of Technology Geospatial Development Club), fostering a spirit of open-source learning and collaboration.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="faqs">
+            <div class="container">
+                <h2 class="text-center">Frequently Asked Questions</h2>
+
+                <div id="faq-accordion" style="max-width: 900px; margin: 40px auto;">
+                    <div class="accordion-item">
+                        <button class="accordion-button" id="faq-h1" aria-expanded="false" aria-controls="faq-c1">
+                            <span>1. What are the prerequisites for joining the bootcamp?</span>
+                            <span class="accordion-icon fas fa-plus" aria-hidden="true"></span>
+                        </button>
+                        <div class="accordion-content" id="faq-c1" role="region" aria-labelledby="faq-h1">
+                            <p>Basic familiarity with GIS concepts (like layers, projections, raster/vector data) is helpful, but not strictly mandatory. The programming sections (Python, JS) start from a beginner level, but we move quickly. A strong desire to learn and a commitment to the $15+$ hours/week workload is the most critical prerequisite.</p>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion-button" id="faq-h2" aria-expanded="false" aria-controls="faq-c2">
+                            <span>2. What is the expected time commitment per week?</span>
+                            <span class="accordion-icon fas fa-plus" aria-hidden="true"></span>
+                        </button>
+                        <div class="accordion-content" id="faq-c2" role="region" aria-labelledby="faq-h2">
+                            <p>We recommend dedicating **$15-20$ hours per week**. This includes $2$ hours for the live coding session, $5-8$ hours for project work, and the rest for reviewing recorded content and readings.</p>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion-button" id="faq-h3" aria-expanded="false" aria-controls="faq-c3">
+                            <span>3. Will I receive a certificate of completion?</span>
+                            <span class="accordion-icon fas fa-plus" aria-hidden="true"></span>
+                        </button>
+                        <div class="accordion-content" id="faq-c3" role="region" aria-labelledby="faq-h3">
+                            <p>Yes, students in the **Standard** and **Mentorship Intensive** tiers who successfully complete and submit the final portfolio project will receive a signed **Certificate of Completion** from CELESTAKIM\_GIS, validating their $180+$ hours of practical geospatial development training.</p>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion-button" id="faq-h4" aria-expanded="false" aria-controls="faq-c4">
+                            <span>4. What software/tools will I need, and are they free?</span>
+                            <span class="accordion-icon fas fa-plus" aria-hidden="true"></span>
+                        </button>
+                        <div class="accordion-content" id="faq-c4" role="region" aria-labelledby="faq-h4">
+                            <p>All core tools are **free and open-source or free for non-commercial use**: Python, QGIS, PostGIS, Leaflet.js, and Google Earth Engine. You will not need to purchase any licenses for the core curriculum.</p>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion-button" id="faq-h5" aria-expanded="false" aria-controls="faq-c5">
+                            <span>5. What if I can't attend the live sessions?</span>
+                            <span class="accordion-icon fas fa-plus" aria-hidden="true"></span>
+                        </button>
+                        <div class="accordion-content" id="faq-c5" role="region" aria-labelledby="faq-h5">
+                            <p>All live sessions are recorded and made available within $24$ hours of the session. While attending live is highly recommended for direct interaction, you can complete the entire course by following the recordings at your own pace.</p>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion-button" id="faq-h6" aria-expanded="false" aria-controls="faq-c6">
+                            <span>6. How does the payment confirmation work with GEOSSG?</span>
+                            <span class="accordion-icon fas fa-plus" aria-hidden="true"></span>
+                        </button>
+                        <div class="accordion-content" id="faq-c6" role="region" aria-labelledby="faq-h6">
+                            <p>Payment is handled by our sponsor, **GEOSSG**. After selecting your tier and making a payment (instructions provided in the checkout modal), you must fill out the GEOSSG payment confirmation form. This is strictly by Celesta Kim and ensures your payment is logged and your course access is approved via the email you provide.</p>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion-button" id="faq-h7" aria-expanded="false" aria-controls="faq-c7">
+                            <span>7. Is this bootcamp suitable for career changers?</span>
+                            <span class="accordion-icon fas fa-plus" aria-hidden="true"></span>
+                        </button>
+                        <div class="accordion-content" id="faq-c7" role="region" aria-labelledby="faq-h7">
+                            <p>Absolutely. The course is structured to take professionals from any background and equip them with the full stack of modern GIS development skills, providing a clear pathway into a new geospatial technology career.</p>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion-button" id="faq-h8" aria-expanded="false" aria-controls="faq-c8">
+                            <span>8. What kind of job titles can I target after this?</span>
+                            <span class="accordion-icon fas fa-plus" aria-hidden="true"></span>
+                        </button>
+                        <div class="accordion-content" id="faq-c8" role="region" aria-labelledby="faq-h8">
+                            <p>Common roles include GIS Developer, Geospatial Analyst, WebGIS Specialist, Earth Engine Developer, and Junior Data Scientist (Geospatial focus). The portfolio you build is designed to directly support these applications.</p>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion-button" id="faq-h9" aria-expanded="false" aria-controls="faq-c9">
+                            <span>9. How is the Mentorship Intensive Tier different?</span>
+                            <span class="accordion-icon fas fa-plus" aria-hidden="true"></span>
+                        </button>
+                        <div class="accordion-content" id="faq-c9" role="region" aria-labelledby="faq-h9">
+                            <p>The Intensive tier includes scheduled **1-on-1 sessions** for personalized code review, career planning, and deep-dive technical assistance that goes beyond the group Q&A. This is for students seeking direct, dedicated guidance from Celesta Kim.</p>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion-button" id="faq-h10" aria-expanded="false" aria-controls="faq-c10">
+                            <span>10. Can I pay in installments?</span>
+                            <span class="accordion-icon fas fa-plus" aria-hidden="true"></span>
+                        </button>
+                        <div class="accordion-content" id="faq-c10" role="region" aria-labelledby="faq-h10">
+                            <p>Currently, we encourage full payment to secure your seat. However, for those with genuine financial constraints, please contact `celestakim018@gmail.com` to discuss potential payment plan options on a case-by-case basis before the program starts.</p>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion-button" id="faq-h11" aria-expanded="false" aria-controls="faq-c11">
+                            <span>11. What kind of support is available outside of live sessions?</span>
+                            <span class="accordion-icon fas fa-plus" aria-hidden="true"></span>
+                        </button>
+                        <div class="accordion-content" id="faq-c11" role="region" aria-labelledby="faq-h11">
+                            <p>We maintain a dedicated **Discord/Slack channel** where you can ask questions, collaborate with peers, and receive asynchronous support from Celesta and teaching assistants throughout the week. This is available to all paid tiers.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="blog" class="bg-dark-accent">
+            <div class="container">
+                <h2 class="text-center">From the Blog: Geospatial Insights</h2>
+                <p class="text-center">A sneak peek into the technical discussions and tutorials we cover.</p>
+
+                <div class="blog-grid">
+                    <article class="blog-post-card shadow-soft">
+                        <small class="text-emerald">Remote Sensing | GEE</small>
+                        <h4>Intro to GEE: Why the Cloud is the Future of Satellite Data</h4>
+                        <p>Google Earth Engine (GEE) isn't just a platform; it's a paradigm shift. For decades, remote sensing involved downloading massive, multi-gigabyte files to local machines. GEE eliminates this bottleneck by bringing the computation to the data...</p>
+                        <p>...Instead of waiting hours to download a Landsat archive, you can write a few lines of JavaScript or Python to filter the entire collection and run a median composite in seconds. This accessibility is why GEE is a cornerstone of our bootcamp curriculum.</p>
+                        <a href="#" class="text-skyblue">Read More <i class="fas fa-arrow-right"></i></a>
+                    </article>
+
+                    <article class="blog-post-card shadow-soft">
+                        <small class="text-emerald">Python | GeoPandas</small>
+                        <h4>Python for GIS — Your First Script: Automating a Spatial Join</h4>
+                        <p>The first step into GIS development is often automating a task you do manually in desktop GIS. Our first Python script focuses on the 'Spatial Join'—a core analytical function. We'll use the GeoPandas library, which acts as a powerful bridge between pandas (data science) and Fiona (vector data I/O)...</p>
+                        <p>...The script allows you to join attributes from one layer to another based on spatial proximity or containment, instantly transforming tedious manual work into a reusable, repeatable script. This is the power of code: efficiency and scalability.</p>
+                        <a href="#" class="text-skyblue">Read More <i class="fas fa-arrow-right"></i></a>
+                    </article>
+
+                    <article class="blog-post-card shadow-soft">
+                        <small class="text-emerald">Career | Portfolio</small>
+                        <h4>Designing a Portfolio That Lands the GIS Developer Job</h4>
+                        <p>A great portfolio for a GIS developer is more than just a list of school projects. It's a demonstrable collection of skills. Recruiters look for two key things: live applications (WebGIS maps/dashboards) and clean, commented code on GitHub...</p>
+                        <p>...Each of your projects should tell a story: define the problem, explain your methodology, showcase the result, and clearly state the tech stack used. This focus on communication and presentation is the final, crucial step in our bootcamp.</p>
+                        <a href="#" class="text-skyblue">Read More <i class="fas fa-arrow-right"></i></a>
+                    </article>
+                </div>
+
+                <div class="text-center" style="margin-top: 40px;">
+                    <a href="${YOUTUBE_URL}" target="_blank" class="btn btn-secondary"><i class="fab fa-youtube"></i> Visit My YouTube Channel for More</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="container">
+                <h2>Get in Touch with Celesta Kim</h2>
+                <div class="content-grid two-col-desktop">
+                    <div class="contact-info-card shadow-soft" role="contentinfo">
+                        <h3>Contact Details</h3>
+                        <p><i class="fas fa-envelope text-emerald"></i> Email: <a href="mailto:${USER_EMAIL}">${USER_EMAIL}</a></p>
+                        <p><i class="fas fa-phone-alt text-emerald"></i> Phone: <a href="tel:${USER_PHONE}">${USER_PHONE}</a></p>
+                        <p><i class="fas fa-id-card-alt text-emerald"></i> Display Handle: **@CELESTAKIM\_GIS**</p>
+                        <p><i class="fas fa-map-marker-alt text-emerald"></i> Location: Nairobi, Kenya (Global Online Program)</p>
+
+                        <div class="social-links">
+                            <h4 class="text-skyblue" style="margin-top: 20px;">Connect Online</h4>
+                            <a href="${LINKEDIN_URL}" target="_blank" rel="noopener noreferrer" aria-label="Celesta Kim's LinkedIn Profile"><i class="fab fa-linkedin"></i></a>
+                            <a href="${YOUTUBE_URL}" target="_blank" rel="noopener noreferrer" aria-label="Celesta Kim's YouTube Channel"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+
+                    <form id="contact-form" action="mailto:${USER_EMAIL}" method="POST" enctype="text/plain" novalidate>
+                        <h3 class="text-emerald">Send a Direct Message</h3>
+
+                        <div class="form-group">
+                            <label for="cName">Your Full Name <span style="color: red;">*</span></label>
+                            <input type="text" id="cName" name="Name" required aria-required="true" placeholder="Your Name">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="cEmail">Email Address <span style="color: red;">*</span></label>
+                            <input type="email" id="cEmail" name="Email" required aria-required="true" placeholder="your@email.com">
+                            <small id="email-error" class="form-error" style="display: none; padding: 5px 0;">Please enter a valid email address.</small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="cPhone">Phone Number</label>
+                            <input type="tel" id="cPhone" name="Phone" placeholder="+2547XXXXXXXX">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="cInterest">Area of Interest <span style="color: red;">*</span></label>
+                            <select id="cInterest" name="Interest" required aria-required="true">
+                                <option value="" disabled selected>Select an option</option>
+                                <option value="Bootcamp Enrollment">Bootcamp Enrollment (Pricing/Details)</option>
+                                <option value="Mentorship">Mentorship Intensive Inquiry</option>
+                                <option value="Collaboration">Professional Collaboration / Partnership</option>
+                                <option value="Media Inquiry">Media / Press Inquiry</option>
+                                <option value="Other">Other General Inquiry</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="cMessage">Your Message <span style="color: red;">*</span></label>
+                            <textarea id="cMessage" name="Message" rows="5" required aria-required="true" placeholder="Your detailed message..."></textarea>
+                        </div>
+
+                        <div class="checkbox-group">
+                            <input type="checkbox" id="cPrivacy" required aria-required="true" name="PrivacyAgreement">
+                            <label for="cPrivacy">I agree to the privacy note <span style="color: red;">*</span></label>
+                        </div>
+                        <p style="font-size: 0.8rem; color: rgba(255, 255, 255, 0.6);">
+                            *Privacy Note: By sending you agree we may store your data (Name, Email, Phone, Message, Interest) to respond to your inquiry; we will not share or sell your data to third parties.
+                        </p>
+
+                        <div id="form-success-message" class="form-message form-success" role="alert">
+                            <i class="fas fa-check-circle"></i> Success! Your message is being prepared for your mail client (or was sent via JavaScript).
+                        </div>
+                        <div id="form-error-message" class="form-message form-error" role="alert">
+                            <i class="fas fa-exclamation-circle"></i> Error! Please fill in all required fields and check your email format.
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 15px;" id="submitButton">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <div class="cookie-banner" id="cookieBanner" role="alert">
+            <p>This site uses cookies for basic analytics and to enhance user experience. By continuing, you agree to our use of cookies. <a href="#privacy-policy" class="text-emerald">Privacy Policy</a></p>
+            <button id="acceptCookies">Accept</button>
+        </div>
+
+        <section id="privacy-policy" style="padding: 40px 20px; font-size: 0.9rem;">
+            <div class="container">
+                <h3 class="text-center text-skyblue">Simplified Privacy Policy</h3>
+                <p><strong>Data Collection:</strong> We collect only the data you submit via the contact or enrollment forms (Name, Email, Phone, Inquiry Type, Message) and store it securely on our email server for the sole purpose of responding to your request and managing your enrollment. We also use client-side local storage for features like the light/dark mode preference.</p>
+                <p><strong>Sharing:</strong> Your personal information is **never** shared, sold, or rented to external marketing lists or third parties. Enrollment data is shared only with the GEOSSG sponsor for payment confirmation purposes, as detailed in the enrollment process.</p>
+                <p><strong>Cookies & Analytics:</strong> This site uses minimal, non-intrusive cookies/local storage for functional purposes (like preference saving) and includes a placeholder for optional, privacy-focused analytics (e.g., Plausible/Umami) to track overall site usage, not personal data.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="logo">
+                <a href="#home" aria-label="CELESTAKIM_GIS Home">CELESTAKIM<span class="text-emerald">_GIS</span></a>
+            </div>
+
+            <div class="footer-nav">
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#curriculum">Curriculum</a></li>
+                    <li><a href="#pricing">Enroll</a></li>
+                    <li><a href="#faqs">FAQs</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#privacy-policy">Privacy</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-social-links">
+                <a href="${LINKEDIN_URL}" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="${YOUTUBE_URL}" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                <a href="https://twitter.com/CELESTAKIM_GIS" target="_blank" rel="noopener noreferrer" aria-label="Twitter/X"><i class="fab fa-twitter"></i></a>
+            </div>
+
+            <p class="copyright-text">
+                © 2026 CELESTAKIM_GIS. All rights reserved.
+                <br>
+                Sponsored by **GEOSSG (GLOBAL EARTH OBSERVATION AND SPATIAL SOLUTIONS GROUP)**.
+                Mentorship by Kimathi Joram (Celesta Kim).
+            </p>
+        </div>
+    </footer>
+
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+
+            // ====================================================================
+            // 1. GLOBAL ELEMENTS & UTILITIES
+            // ====================================================================
+            const header = document.getElementById('header');
+            const navLinks = document.querySelectorAll('.nav-link');
+            const menuToggle = document.getElementById('menuToggle');
+            const mainNav = document.getElementById('mainNav');
+            const sections = document.querySelectorAll('section');
+
+            // Simple debounce utility
+            const debounce = (func, delay) => {
+                let timeout;
+                return (...args) => {
+                    clearTimeout(timeout);
+                    timeout = setTimeout(() => func.apply(this, args), delay);
+                };
+            };
+
+
+            // ====================================================================
+            // 2. STICKY NAV & SCROLL LOGIC
+            // ====================================================================
+
+            // Smooth scroll function
+            const smoothScroll = (targetId) => {
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    const headerHeight = header.offsetHeight;
+                    const targetPosition = targetElement.offsetTop - headerHeight;
+                    window.scrollTo({
+                        top: targetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            };
+
+            // Add smooth scroll to all nav links
+            navLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    smoothScroll(this.getAttribute('href'));
+                    // Collapse mobile menu after clicking
+                    if (mainNav.classList.contains('active')) {
+                        mainNav.classList.remove('active');
+                        menuToggle.setAttribute('aria-expanded', 'false');
+                        menuToggle.querySelector('.fas').className = 'fas fa-bars';
+                    }
+                });
+            });
+
+            // Intersection Observer for active link highlighting
+            const observerOptions = {
+                root: null,
+                rootMargin: `-${header.offsetHeight}px 0px 0px 0px`,
+                threshold: 0.5 // Highlighting link when 50% of section is visible
+            };
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        // Remove 'active' from all links
+                        navLinks.forEach(link => link.classList.remove('active'));
+
+                        // Add 'active' to the link corresponding to the intersecting section
+                        const activeLink = document.querySelector(`nav a[href="#${entry.target.id}"]`);
+                        if (activeLink) {
+                            activeLink.classList.add('active');
+                        }
+                    }
+                });
+            }, observerOptions);
+
+            sections.forEach(section => observer.observe(section));
+
+
+            // ====================================================================
+            // 3. MOBILE HAMBURGER MENU
+            // ====================================================================
+            menuToggle.addEventListener('click', () => {
+                const isExpanded = menuToggle.getAttribute('aria-expanded') === 'true' || false;
+                mainNav.classList.toggle('active');
+                menuToggle.setAttribute('aria-expanded', !isExpanded);
+                // Toggle icon
+                if (isExpanded) {
+                    menuToggle.querySelector('.fas').className = 'fas fa-bars';
+                } else {
+                    menuToggle.querySelector('.fas').className = 'fas fa-times'; // X icon
+                }
+            });
+
+
+            // ====================================================================
+            // 4. COUNTDOWN TIMER
+            // ====================================================================
+            const countdownTimer = () => {
+                const now = new Date().getTime();
+                const distance = PROGRAM_START_DATE.getTime() - now;
+
+                // Calculate time units
+                const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+                // Helper to format two digits
+                const formatTime = (time) => String(time).padStart(2, '0');
+
+                // Update the DOM elements
+                if (distance > 0) {
+                    document.getElementById('days').innerText = formatTime(days);
+                    document.getElementById('hours').innerText = formatTime(hours);
+                    document.getElementById('minutes').innerText = formatTime(minutes);
+                    document.getElementById('seconds').innerText = formatTime(seconds);
+
+                    // Re-enable the video modal button when the date is hit (2026)
+                    document.getElementById('openVideoModal').disabled = false;
+                } else {
+                    // Stop the timer and update the message
+                    clearInterval(countdownInterval);
+                    document.getElementById('countdown').innerHTML = `<p class="text-emerald" style="font-size:1.5rem;">Bootcamp is LIVE! Enroll Today!</p>`;
+                }
+            };
+
+            // Run the countdown immediately and then every second
+            countdownTimer();
+            const countdownInterval = setInterval(countdownTimer, 1000);
+
+            // Pulse animation for Hero CTA (simple CSS class toggle for effect)
+            const heroCta = document.getElementById('heroCta');
+            if (heroCta) {
+                heroCta.classList.add('cta-pulse-active'); // Assume CSS animation is defined for .cta-pulse-active
+            }
+
+
+            // ====================================================================
+            // 5. ACCORDIONS (FAQ & Curriculum)
+            // ====================================================================
+            const setupAccordion = (containerId) => {
+                const container = document.getElementById(containerId);
+                if (!container) return;
+
+                const buttons = container.querySelectorAll('.accordion-button');
+
+                buttons.forEach(button => {
+                    button.addEventListener('click', () => {
+                        const contentId = button.getAttribute('aria-controls');
+                        const content = document.getElementById(contentId);
+                        const isExpanded = button.getAttribute('aria-expanded') === 'true';
+
+                        // Check if this is the curriculum, which can be multi-expanded
+                        const isCurriculum = containerId === 'curriculum-accordion';
+
+                        if (!isCurriculum && !isExpanded) {
+                            // Close any currently open FAQ item (for single-open accordion behavior)
+                            container.querySelectorAll('.accordion-button[aria-expanded="true"]').forEach(openButton => {
+                                if (openButton !== button) {
+                                    openButton.setAttribute('aria-expanded', 'false');
+                                    const openContent = document.getElementById(openButton.getAttribute('aria-controls'));
+                                    openContent.style.maxHeight = null;
+                                }
+                            });
+                        }
+
+                        // Toggle the clicked item
+                        button.setAttribute('aria-expanded', !isExpanded);
+                        if (isExpanded) {
+                            content.style.maxHeight = null;
+                        } else {
+                            // Set max-height to the actual scroll height for smooth animation
+                            content.style.maxHeight = content.scrollHeight + "px";
+                        }
+                    });
+                });
+            };
+
+            setupAccordion('faq-accordion');
+            setupAccordion('curriculum-accordion');
+
+            // Curriculum Controls (Expand/Collapse All)
+            document.getElementById('expandAllCurriculum').addEventListener('click', () => {
+                document.getElementById('curriculum-accordion').querySelectorAll('.accordion-button').forEach(button => {
+                    button.setAttribute('aria-expanded', 'true');
+                    const content = document.getElementById(button.getAttribute('aria-controls'));
+                    content.style.maxHeight = content.scrollHeight + "px";
+                });
+            });
+
+            document.getElementById('collapseAllCurriculum').addEventListener('click', () => {
+                document.getElementById('curriculum-accordion').querySelectorAll('.accordion-button').forEach(button => {
+                    button.setAttribute('aria-expanded', 'false');
+                    document.getElementById(button.getAttribute('aria-controls')).style.maxHeight = null;
+                });
+            });
+
+            // Download Syllabus PDF (Client-side print/PDF generation)
+            document.getElementById('downloadSyllabusBtn').addEventListener('click', (e) => {
+                e.preventDefault();
+                alert("Generating a Print-Friendly/PDF View of the Curriculum. Please use your browser's Print-to-PDF function.");
+                // This triggers the CSS Print Stylesheet
+                window.print();
+            });
+
+
+            // ====================================================================
+            // 6. CONTACT FORM VALIDATION & MAILTO FALLBACK
+            // ====================================================================
+            const contactForm = document.getElementById('contact-form');
+            const cEmail = document.getElementById('cEmail');
+            const emailError = document.getElementById('email-error');
+            const formSuccess = document.getElementById('form-success-message');
+            const formError = document.getElementById('form-error-message');
+
+            const validateEmail = (email) => {
+                const re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                return re.test(String(email).toLowerCase());
+            };
+
+            const clientSideValidation = () => {
+                let isValid = true;
+
+                // 1. Basic required field check (novalidate handles most of this)
+                contactForm.querySelectorAll('[required]').forEach(field => {
+                    if (!field.value.trim() || (field.type === 'checkbox' && !field.checked)) {
+                        field.style.borderColor = 'red';
+                        isValid = false;
+                    } else {
+                        field.style.borderColor = ''; // Reset
+                    }
+                });
+
+                // 2. Email format check
+                if (!validateEmail(cEmail.value.trim())) {
+                    cEmail.style.borderColor = 'red';
+                    emailError.style.display = 'block';
+                    isValid = false;
+                } else {
+                    cEmail.style.borderColor = '';
+                    emailError.style.display = 'none';
+                }
+
+                return isValid;
+            };
+
+            contactForm.addEventListener('submit', function(e) {
+                // Hide previous messages
+                formSuccess.style.display = 'none';
+                formError.style.display = 'none';
+
+                if (clientSideValidation()) {
+                    // Validation passed, check if JS can send (not possible directly) or if mailto fallback should be prepared.
+
+                    // Since true AJAX/server-side sending is not allowed in a single file,
+                    // we prepare the mailto link with prefilled subject/body.
+
+                    const name = document.getElementById('cName').value.trim();
+                    const interest = document.getElementById('cInterest').value.trim();
+                    const message = document.getElementById('cMessage').value.trim();
+                    const phone = document.getElementById('cPhone').value.trim();
+
+                    const subject = encodeURIComponent(`Inquiry from ${name}: ${interest}`);
+                    const body = encodeURIComponent(`
+                        Name: ${name}
+                        Email: ${cEmail.value.trim()}
+                        Phone: ${phone}
+                        Interest: ${interest}
+
+                        --- Message ---
+                        ${message}
+                    `);
+
+                    // Update the mailto: action
+                    const mailtoLink = `mailto:${USER_EMAIL}?subject=${subject}&body=${body}`;
+                    contactForm.setAttribute('action', mailtoLink);
+                    contactForm.setAttribute('enctype', 'text/plain'); // Required for mailto forms
+
+                    // Allow the form to submit and open the mail client
+                    formSuccess.style.display = 'block';
+                    // We don't preventDefault, so the form submits (opens mail client)
+                } else {
+                    e.preventDefault(); // Stop submission if client-side validation fails
+                    formError.style.display = 'block';
+                }
+            });
+
+            // ====================================================================
+            // 7. ENROLLMENT CART & MODAL
+            // ====================================================================
+            const cart = {
+                tier: null,
+                price: 0.00,
+                name: ""
+            };
+
+            const checkoutModal = document.getElementById('checkoutModal');
+            const closeModals = document.querySelectorAll('.close-modal');
+
+            const showModal = (modalElement) => {
+                modalElement.classList.add('active');
+                modalElement.setAttribute('aria-hidden', 'false');
+                document.body.style.overflow = 'hidden'; // Prevent background scroll
+            };
+
+            const hideModal = (modalElement) => {
+                modalElement.classList.remove('active');
+                modalElement.setAttribute('aria-hidden', 'true');
+                document.body.style.overflow = 'auto';
+            };
+
+            // Close buttons functionality
+            closeModals.forEach(btn => btn.addEventListener('click', () => {
+                document.querySelectorAll('.modal-overlay').forEach(m => hideModal(m));
+            }));
+
+            // Close modal when clicking outside
+            document.querySelectorAll('.modal-overlay').forEach(modal => {
+                modal.addEventListener('click', (e) => {
+                    if (e.target === modal) {
+                        hideModal(modal);
+                    }
+                });
+            });
+
+            // Add to Cart Logic
+            document.querySelectorAll('.add-to-cart').forEach(button => {
+                button.addEventListener('click', () => {
+                    cart.tier = button.dataset.tier;
+                    cart.price = parseFloat(button.dataset.price);
+                    cart.name = button.dataset.name;
+
+                    // Update modal content
+                    document.getElementById('selectedTierName').innerText = cart.name;
+                    document.getElementById('selectedTierPrice').innerText = `$${cart.price} USD`;
+                    document.getElementById('cartTotal').innerText = `$${cart.price} USD`;
+
+                    // For the Free Audit Pass, adjust the CTA text and price accordingly
+                    if (cart.tier === 'audit') {
+                        document.getElementById('selectedTierPrice').innerText = `Free`;
+                        document.getElementById('cartTotal').innerText = `Free`;
+                        // Could potentially change the button text to a simple 'Get Access'
+                    }
+
+                    showModal(checkoutModal);
+                });
+            });
+
+            // ====================================================================
+            // 8. VIDEO MODAL & WAITLIST
+            // ====================================================================
+            const videoModal = document.getElementById('videoModal');
+            document.getElementById('openVideoModal').addEventListener('click', () => {
+                showModal(videoModal);
+            });
+
+            const waitlistForm = document.getElementById('waitlistForm');
+            const waitlistMessage = document.getElementById('waitlistMessage');
+            waitlistForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                // In a real app, this would send an AJAX request to a server.
+                // Here, we simulate success and show a thank you message.
+                waitlistMessage.style.display = 'block';
+                waitlistForm.reset();
+                waitlistForm.style.display = 'none';
+                setTimeout(() => hideModal(videoModal), 3000);
+            });
+
+
+            // ====================================================================
+            // 9. LIGHT/DARK MODE TOGGLE (Not implemented in UI, just logic stub)
+            // ====================================================================
+            /*
+            // This is a stub for the dark mode logic.
+            const STORAGE_KEY = 'darkModePreference';
+            const toggleDarkMode = () => {
+                const isDark = document.body.classList.toggle('light-mode');
+                localStorage.setItem(STORAGE_KEY, isDark ? 'light' : 'dark');
+                // You'd need to add 'light-mode' CSS rules to the <style> block
+                // to make this functional.
+            };
+            const applyInitialTheme = () => {
+                const savedTheme = localStorage.getItem(STORAGE_KEY);
+                if (savedTheme === 'light') {
+                    document.body.classList.add('light-mode');
+                } else if (!savedTheme && window.matchMedia('(prefers-color-scheme: light)').matches) {
+                    // Optional: Follow OS preference if no user preference saved
+                    // document.body.classList.add('light-mode');
+                }
+            };
+            applyInitialTheme();
+            // Assuming a button with ID 'themeToggle' exists:
+            // document.getElementById('themeToggle').addEventListener('click', toggleDarkMode);
+            */
+
+
+            // ====================================================================
+            // 10. COOKIE BANNER
+            // ====================================================================
+            const cookieBanner = document.getElementById('cookieBanner');
+            const COOKIE_STORAGE_KEY = 'cookiesAccepted';
+
+            const showCookieBanner = () => {
+                if (!localStorage.getItem(COOKIE_STORAGE_KEY)) {
+                    cookieBanner.style.display = 'flex';
+                }
+            };
+
+            document.getElementById('acceptCookies').addEventListener('click', () => {
+                localStorage.setItem(COOKIE_STORAGE_KEY, 'true');
+                cookieBanner.style.display = 'none';
+            });
+
+            showCookieBanner();
+
+        });
+
+    </script>
+
+    </body>
+</html>
